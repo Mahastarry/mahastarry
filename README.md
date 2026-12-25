@@ -1,6 +1,6 @@
-~ hi, I'm Maha Sweta ✨
+~ Hi, I'm Maha Sweta ✨
 
-~ systems engineering, interface architecture, and deep-space R&D
+~ Systems engineering, interface architecture, and deep-space R&D
 
 
 <p align="center">
